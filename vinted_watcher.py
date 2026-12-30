@@ -110,3 +110,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+cd ~
+curl -L -o vinted_watcher.py https://raw.githubusercontent.com/Homik9345/Vinted/main/vinted_watcher.py
+
